@@ -13,7 +13,7 @@ This recipe stands on other people's work. Please star them.
 - **Qwen / Alibaba**, **[huihui-ai](https://huggingface.co/huihui-ai)**, **[root4k](https://huggingface.co/root4k)** — base, ablit, oQ4e-mtp  
 - **[ml-explore/MLX](https://github.com/ml-explore/mlx)** and Apple Neural Engine  
 
-Full list: **[CREDITS.md](CREDITS.md)**. Please donate / support: **[github.com/sponsors/drowzeys](https://github.com/sponsors/drowzeys)**.
+Full list: **[CREDITS.md](CREDITS.md)**. Please donate / support: **[GoFundMe](https://t.co/5O4WUxexXa)**.
 
 ## Headline (measured 2026-08-23, M3 Ultra 256 GB)
 
@@ -61,4 +61,4 @@ docker run --rm -v "$PWD":/out ghcr.io/drowzeys/keys-mac-omlx-qwen38-dualane:1.0
 
 ## Credits
 
-See **[CREDITS.md](CREDITS.md)** — oMLX, Dual-ANE authors, Qwen, Huihui, root4k, MLX. Pack: drowzeys / keys.
+Thanks to everyone who contributed — full credits in **[CREDITS.md](CREDITS.md)** (oMLX, Dual-ANE authors, Qwen, Huihui, root4k, MLX). Pack: drowzeys / keys.
