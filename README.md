@@ -4,6 +4,17 @@
 
 Previous 0.6.1 pack: [`previous-version/`](previous-version/README.md)
 
+## Big thanks
+
+This recipe stands on other people's work. Please star them.
+
+- **[jundot/omlx](https://github.com/jundot/omlx)** — oMLX, oQ, Lightning MTP, Dual-ANE prefill  
+- **[@onthehub97](https://github.com/onthehub97)** — Dual-ANE/GPU prompt processing  
+- **Qwen / Alibaba**, **[huihui-ai](https://huggingface.co/huihui-ai)**, **[root4k](https://huggingface.co/root4k)** — base, ablit, oQ4e-mtp  
+- **[ml-explore/MLX](https://github.com/ml-explore/mlx)** and Apple Neural Engine  
+
+Full list: **[CREDITS.md](CREDITS.md)**.
+
 ## Headline (measured 2026-08-23, M3 Ultra 256 GB)
 
 Real-serve, thinking **off**, decode = post-TTFT. Model id `qwen38-27b-ablit-fp16` (Huihui oQ4e Dual-ANE+GDN+CPU path).
@@ -50,4 +61,4 @@ docker run --rm -v "$PWD":/out ghcr.io/drowzeys/keys-mac-omlx-qwen38-dualane:1.0
 
 ## Credits
 
-oMLX: [jundot/omlx](https://github.com/jundot/omlx). Ablit checkpoint: Huihui / root4k. Pack: drowzeys / keys. [CREDITS.md](CREDITS.md)
+See **[CREDITS.md](CREDITS.md)** — oMLX, Dual-ANE authors, Qwen, Huihui, root4k, MLX. Pack: drowzeys / keys.

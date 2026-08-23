@@ -1,14 +1,17 @@
 # Credits
 
-This pack is an integration and measurement effort. Essentially all of the engineering it depends on
-is other people's work. Credit where it belongs:
+**Big thanks.** This pack is an integration and measurement effort. Essentially all of the
+engineering it depends on is other people's work. Star and cite them first.
+
+## Engine, quantization and the ANE path
 
 ## Engine, quantization and the ANE path
 
 **[jundot/omlx](https://github.com/jundot/omlx)** (Apache-2.0) — the oMLX inference server, the oQ
 mixed-precision quantization system, Lightning MTP, and the experimental dual-ANE/GPU prefill that
 this whole recipe exists to exercise. The prebuilt kernel in `prebuilt/` is compiled unmodified from
-their v0.6.1 source.
+their v0.6.1 source. **1.0 Beta** runs the same Dual-ANE path on **oMLX 0.6.3rc2** plus CPU
+offload / GDN knobs measured on this Studio.
 
 From the [0.6.1 release](https://github.com/jundot/omlx/releases/tag/v0.6.1) specifically:
 
