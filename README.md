@@ -13,7 +13,7 @@ This recipe stands on other people's work. Please star them.
 - **Qwen / Alibaba**, **[huihui-ai](https://huggingface.co/huihui-ai)**, **[root4k](https://huggingface.co/root4k)** — base, ablit, oQ4e-mtp  
 - **[ml-explore/MLX](https://github.com/ml-explore/mlx)** and Apple Neural Engine  
 
-Full list: **[CREDITS.md](CREDITS.md)**.
+Full list: **[CREDITS.md](CREDITS.md)**. Please donate / support: **[github.com/sponsors/drowzeys](https://github.com/sponsors/drowzeys)**.
 
 ## Headline (measured 2026-08-23, M3 Ultra 256 GB)
 
