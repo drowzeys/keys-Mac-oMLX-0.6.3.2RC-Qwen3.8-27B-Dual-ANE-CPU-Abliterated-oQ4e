@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "models": {
+    "qwen38-27b-ablit": {
+      "qwen35_ane_prefill_enabled": true,
+      "qwen35_ane_prefill_sequence_length": 2048,
+      "qwen35_ane_prefill_fraction": 0.53,
+      "qwen35_ane_prefill_max_layers": 64,
+      "qwen35_ane_prefill_dual_ane": true,
+      "qwen35_ane_prefill_gdn": false,
+      "qwen35_ane_prefill_gdn_max_layers": 0,
+      "mtp_enabled": true,
+      "mtp_num_draft_tokens": 3
+    },
+    "qwen38-27b-ablit-fp16": {
+      "qwen35_ane_prefill_enabled": true,
+      "qwen35_ane_prefill_sequence_length": 2048,
+      "qwen35_ane_prefill_fraction": 0.53,
+      "qwen35_ane_prefill_max_layers": 64,
+      "qwen35_ane_prefill_dual_ane": true,
+      "qwen35_ane_prefill_gdn": true,
+      "qwen35_ane_prefill_gdn_fraction": 0.5,
+      "qwen35_ane_prefill_gdn_max_layers": 48,
+      "cpu_offload_fraction": 0.125,
+      "cpu_offload_threads": 12,
+      "mtp_enabled": true,
+      "mtp_num_draft_tokens": 3
+    }
+  }
+}

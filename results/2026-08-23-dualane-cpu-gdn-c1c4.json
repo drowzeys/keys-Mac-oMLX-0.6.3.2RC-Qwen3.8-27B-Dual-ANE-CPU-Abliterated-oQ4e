@@ -1,0 +1,285 @@
+{
+  "note": "Primary: structural + list/essay/reading. Count diagnostic. thinking=false temp=0. decode=post-TTFT.",
+  "url": "http://127.0.0.1:11500",
+  "model": "qwen38-27b-ablit-fp16",
+  "kwargs": {
+    "thinking": false,
+    "enable_thinking": false
+  },
+  "conc": 4,
+  "c1": {
+    "structural": {
+      "decode_tok_s": [
+        70.07,
+        68.83,
+        69.12
+      ],
+      "wall_tok_s": [
+        64.7,
+        63.6,
+        63.83
+      ],
+      "completion_tokens": [
+        512,
+        512,
+        512
+      ],
+      "ttft_ms": [
+        606,
+        612,
+        614
+      ],
+      "median_decode": 69.12,
+      "median_wall": 63.83,
+      "best_decode": 70.07,
+      "preview": "[{\"host\":\"gpu-node-01\",\"gpuIndex\":0,\"utilPct\":85,\"tempC\":62,\"powerW\":245,\"memUsedMb\":18432},{\"host\":\"gpu-node-01\",\"gpuIndex\":1,\"utilPct\":92,",
+      "finish": [
+        "length",
+        "length",
+        "length"
+      ],
+      "role": "primary"
+    },
+    "list": {
+      "decode_tok_s": [
+        83.55,
+        77.64,
+        76.9
+      ],
+      "wall_tok_s": [
+        68.07,
+        63.29,
+        63.72
+      ],
+      "completion_tokens": [
+        190,
+        190,
+        190
+      ],
+      "ttft_ms": [
+        517,
+        555,
+        511
+      ],
+      "median_decode": 77.64,
+      "median_wall": 63.72,
+      "best_decode": 83.55,
+      "preview": "1. the 2. be 3. to 4. of 5. and 6. a 7. in 8. that 9. have 10. I 11. it 12. for 13. not 14. on 15. with 16. he 17. as 18. you 19. do 20. at ",
+      "finish": [
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "role": "primary"
+    },
+    "essay": {
+      "decode_tok_s": [
+        50.48,
+        48.4,
+        49.55
+      ],
+      "wall_tok_s": [
+        46.65,
+        44.89,
+        45.82
+      ],
+      "completion_tokens": [
+        320,
+        320,
+        320
+      ],
+      "ttft_ms": [
+        521,
+        518,
+        527
+      ],
+      "median_decode": 49.55,
+      "median_wall": 45.82,
+      "best_decode": 50.48,
+      "preview": "In the relentless rhythm of urban life, where concrete towers pierce the sky and traffic hums ceaselessly, public parks serve as vital sanct",
+      "finish": [
+        "length",
+        "length",
+        "length"
+      ],
+      "role": "primary"
+    },
+    "reading": {
+      "decode_tok_s": [
+        49.14,
+        50.63,
+        48.58
+      ],
+      "wall_tok_s": [
+        43.0,
+        43.72,
+        42.32
+      ],
+      "completion_tokens": [
+        179,
+        179,
+        179
+      ],
+      "ttft_ms": [
+        520,
+        559,
+        545
+      ],
+      "median_decode": 49.14,
+      "median_wall": 43.0,
+      "best_decode": 50.63,
+      "preview": "Multi-agent systems often rely on a common system prompt to define shared behaviors, tools, and context for all agents. In standard LLM infe",
+      "finish": [
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "role": "primary"
+    },
+    "count": {
+      "decode_tok_s": [
+        79.1,
+        80.95,
+        78.1
+      ],
+      "wall_tok_s": [
+        60.02,
+        61.44,
+        58.54
+      ],
+      "completion_tokens": [
+        110,
+        110,
+        110
+      ],
+      "ttft_ms": [
+        442,
+        431,
+        470
+      ],
+      "median_decode": 79.1,
+      "median_wall": 60.02,
+      "best_decode": 80.95,
+      "preview": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40",
+      "finish": [
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "role": "diagnostic"
+    }
+  },
+  "c4": {
+    "structural": {
+      "samples": [
+        {
+          "aggregate_tok_s": 79.8,
+          "median_stream_decode": 21.62,
+          "total_tok": 2048,
+          "wall_s": 25.66,
+          "median_ttft_ms": 1889.98
+        },
+        {
+          "aggregate_tok_s": 79.5,
+          "median_stream_decode": 21.53,
+          "total_tok": 2048,
+          "wall_s": 25.76,
+          "median_ttft_ms": 1886.78
+        }
+      ],
+      "median_aggregate": 79.65,
+      "best_aggregate": 79.8,
+      "median_stream_decode": 21.58,
+      "role": "primary"
+    },
+    "list": {
+      "samples": [
+        {
+          "aggregate_tok_s": 72.93,
+          "median_stream_decode": 21.33,
+          "total_tok": 760,
+          "wall_s": 10.42,
+          "median_ttft_ms": 1460.19
+        },
+        {
+          "aggregate_tok_s": 74.88,
+          "median_stream_decode": 22.01,
+          "total_tok": 760,
+          "wall_s": 10.15,
+          "median_ttft_ms": 1461.8
+        }
+      ],
+      "median_aggregate": 73.91,
+      "best_aggregate": 74.88,
+      "median_stream_decode": 21.67,
+      "role": "primary"
+    },
+    "essay": {
+      "samples": [
+        {
+          "aggregate_tok_s": 79.35,
+          "median_stream_decode": 21.96,
+          "total_tok": 1280,
+          "wall_s": 16.13,
+          "median_ttft_ms": 1472.47
+        },
+        {
+          "aggregate_tok_s": 78.75,
+          "median_stream_decode": 21.79,
+          "total_tok": 1280,
+          "wall_s": 16.25,
+          "median_ttft_ms": 1483.52
+        }
+      ],
+      "median_aggregate": 79.05,
+      "best_aggregate": 79.35,
+      "median_stream_decode": 21.88,
+      "role": "primary"
+    },
+    "reading": {
+      "samples": [
+        {
+          "aggregate_tok_s": 74.05,
+          "median_stream_decode": 22.07,
+          "total_tok": 716,
+          "wall_s": 9.67,
+          "median_ttft_ms": 1468.49
+        },
+        {
+          "aggregate_tok_s": 72.05,
+          "median_stream_decode": 21.57,
+          "total_tok": 716,
+          "wall_s": 9.94,
+          "median_ttft_ms": 1551.96
+        }
+      ],
+      "median_aggregate": 73.05,
+      "best_aggregate": 74.05,
+      "median_stream_decode": 21.82,
+      "role": "primary"
+    },
+    "count": {
+      "samples": [
+        {
+          "aggregate_tok_s": 68.26,
+          "median_stream_decode": 20.95,
+          "total_tok": 440,
+          "wall_s": 6.45,
+          "median_ttft_ms": 1140.69
+        },
+        {
+          "aggregate_tok_s": 68.54,
+          "median_stream_decode": 20.78,
+          "total_tok": 440,
+          "wall_s": 6.42,
+          "median_ttft_ms": 1066.25
+        }
+      ],
+      "median_aggregate": 68.4,
+      "best_aggregate": 68.54,
+      "median_stream_decode": 20.87,
+      "role": "diagnostic"
+    }
+  },
+  "ts": 1787514369.65753
+}

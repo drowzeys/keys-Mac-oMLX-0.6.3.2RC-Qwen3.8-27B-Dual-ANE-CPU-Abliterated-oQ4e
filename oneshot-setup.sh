@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# One-shot setup: Qwen3.8-27B abliterated oQ4e-MTP on oMLX 0.6.1
+# One-shot setup: Qwen3.8-27B abliterated oQ4e-MTP on oMLX 0.6.3rc2 (1.0 Beta pack)
 #                 with dual-ANE/GPU prefill + Lightning MTP k=3
 #
 #   bash oneshot-setup.sh              # full setup
